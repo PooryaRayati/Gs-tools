@@ -1,7 +1,8 @@
+"use client";
 import Link from "next/link";
-import { use, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import Cookies from 'js-cookie';
-import { queryTraceSpans } from "next/dist/build/swc/generated-native";
+
 
 export default function LaptopHeader() {
 
@@ -17,7 +18,6 @@ export default function LaptopHeader() {
 
     useEffect(() => {
         const token = Cookies.get("token")
-        console.log(token)
         if (token) {
             setLoggedin(true)
         }

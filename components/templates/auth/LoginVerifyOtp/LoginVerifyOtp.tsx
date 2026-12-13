@@ -26,8 +26,10 @@ const LoginVerifyOtp = ({ mobilePhone }: { mobilePhone: string }) => {
     try {
       setIsLoading(true);
       const result = await submitLoginOtpVerifyApi(values);
-      Cookies.set('token', JSON.stringify(result.data));
+      
       if (result.status === 201 || result.status === 200) {
+        Cookies.set('token', JSON.stringify(result.data));
+        Cookies.set('Phone', mobilePhone);
         window.location.href = "/"
       }
     } catch (error) {

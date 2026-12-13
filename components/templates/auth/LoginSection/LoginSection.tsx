@@ -23,14 +23,7 @@ const LoginSection = () => {
       const result = await submitLoginApi(values);
       if (result.status === 201) {
         setNextStep(true);
-        // window.location.href = ""
-        // notifications.show({
-        //   title: '',
-        //   message: 'کد ورود ارسال گردید.',
-        //   radius: 'md',
-        //   color: 'violet',
-        //   icon: <ConfirmIcon strokeWidth={2} />,
-        // });
+
       }
     } catch (error) {
       showSwal('!شماره موبایل وجود ندارد', '', 'error', "تلاش مجدد");
@@ -115,7 +108,7 @@ const LoginSection = () => {
           </div>
         </form>
       )}
-      <Footer/>
+      <Footer />
     </div>
 
   );

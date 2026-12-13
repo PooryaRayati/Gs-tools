@@ -1,5 +1,8 @@
+"use client";
+
 import { List } from '@mantine/core';
 import MediaPortal from './mediaPortal';
+import Link from 'next/link';
 
 export default function Footer() {
 
@@ -22,7 +25,7 @@ export default function Footer() {
                         <List.Item className='text-sm h-2'> </List.Item>
                         <List.Item className='text-sm opacity-76 h-7'>راهنمای انتخاب ابزار </List.Item>
                         <List.Item className='text-sm opacity-76 h-7'>شرایط ارسال</List.Item>
-                        <List.Item className='text-sm opacity-76 h-7'>قوانین بازگشت کالا</List.Item>
+                        <Link href={"/rules"}><List.Item className='text-sm opacity-76 h-7'>قوانین</List.Item></Link>
                         <List.Item className='text-sm opacity-76 h-7'>گارانتی محصولات</List.Item>
                     </List>
                     <br />
@@ -34,7 +37,7 @@ export default function Footer() {
                         <List.Item className='text-sm opacity-76 h-7'>همه محصولات</List.Item>
                         <List.Item className='text-sm opacity-76 h-7'>محصولات تخفیف دار</List.Item>
                         <List.Item className='text-sm opacity-76 h-7'>بلاگ</List.Item>
-                        <List.Item className='text-sm opacity-76 h-7'>درباره ما</List.Item>
+                        <Link href={"/about-us"}><List.Item className='text-sm opacity-76 h-7'>درباره ما</List.Item></Link>
                     </List>
                     <br />
                     <hr />

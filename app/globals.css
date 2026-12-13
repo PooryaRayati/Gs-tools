@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Base_font";
+  src: url("/Fonts/Vazirmatn/Vazirmatn-VariableFont_wght.ttf");
+}
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -19,10 +23,6 @@
   }
 }
 
-@font-face {
-  font-family: "Base_font";
-  src: url("/Fonts/Vazirmatn/Vazirmatn-VariableFont_wght.ttf");
-}
 
 @media only screen and (max-width:1150px) {
   .top_text {
@@ -115,6 +115,10 @@
     display: flex;
   }
 
+  .text_big_size{
+    font-size: 35px;
+  }
+
 
 }
 
@@ -155,6 +159,20 @@
 
   .info{
     width: 91%;
+  }
+
+  .text_big_size{
+    font-size: 36px;
+  }
+
+  .text_small_size{
+    width: 81%;
+  }
+
+  .text_small_size2{
+    width: 100%;
+    font-size: 12px;
+    background-color: #002fffa4;
   }
 }
 
@@ -218,6 +236,25 @@
     height: 50px;
     border-radius: 10px;
     box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+  }
+
+  .text_big_size{
+    font-size: 25px;
+  }
+  
+  .text_small_size{
+    width: 85%;
+    font-size: 13px;
+  }
+
+  .text_small_size2{
+    font-size: 13px;
+  }
+
+  .button_box_info button{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-inline: 16px;
   }
 }
 
